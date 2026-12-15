@@ -16,40 +16,40 @@
   <circle cx="24" cy="20" r="6" fill="#f87171"/>
   <circle cx="46" cy="20" r="6" fill="#fbbf24"/>
   <circle cx="68" cy="20" r="6" fill="#34d399"/>
-  <text x="350" y="25" text-anchor="middle" font-family="Courier New,Consolas,monospace" font-size="13" fill="#94a3b8">di7xu@dev: ~/workspace</text>
+  <text x="350" y="25" text-anchor="middle" font-family="Courier New,Consolas,monospace" font-size="13" fill="#94a3b8">di7xu@dev: ~/portfolio</text>
 
   <text x="28" y="76" font-family="Courier New,Consolas,monospace" font-size="14.5" fill="#e2e8f0" opacity="0">
-    $ di7xu --profile --stack
+    $ di7xu --whoami --stack
     <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.035;0.04;0.95;1" dur="16s" repeatCount="indefinite"/>
   </text>
 
   <text x="28" y="106" font-family="Courier New,Consolas,monospace" font-size="14.5" fill="#34d399" opacity="0">
-    [ OK ] frontend............. React · TypeScript · Tailwind
+    [ OK ] languages............ Python · Rust · TS · Kotlin · Java · C++
     <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.14;0.145;0.95;1" dur="16s" repeatCount="indefinite"/>
   </text>
 
   <text x="28" y="135" font-family="Courier New,Consolas,monospace" font-size="14.5" fill="#34d399" opacity="0">
-    [ OK ] backend-systems...... Rust · Tauri v2 · Fastify · Python
+    [ OK ] web-and-backend...... React 19 · FastAPI · Axum · Supabase
     <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.25;0.255;0.95;1" dur="16s" repeatCount="indefinite"/>
   </text>
 
   <text x="28" y="164" font-family="Courier New,Consolas,monospace" font-size="14.5" fill="#34d399" opacity="0">
-    [ OK ] mobile-apps.......... Kotlin · Jetpack Compose · Android
+    [ OK ] native-and-mobile.... Tauri v2 · Win32/D3D11 · Jetpack Compose
     <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.36;0.365;0.95;1" dur="16s" repeatCount="indefinite"/>
   </text>
 
   <text x="28" y="193" font-family="Courier New,Consolas,monospace" font-size="14.5" fill="#38bdf8" opacity="0">
-    [ &gt;&gt; ] ai-automation........ OpenCV · FFmpeg · Groq · GenAI
+    [ &gt;&gt; ] ai-and-media......... Gemini · Groq · OpenCV · FFmpeg
     <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.47;0.475;0.95;1" dur="16s" repeatCount="indefinite"/>
   </text>
 
   <text x="28" y="222" font-family="Courier New,Consolas,monospace" font-size="14.5" fill="#a5b4fc" opacity="0">
-    [ &gt;&gt; ] shipped.............. FastPrint · LiteWall · Clipper
+    [ &gt;&gt; ] shipped.............. FastPrint · CampusCare · LiteWall · Clipper
     <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.58;0.585;0.95;1" dur="16s" repeatCount="indefinite"/>
   </text>
 
   <text x="28" y="251" font-family="Courier New,Consolas,monospace" font-size="14.5" fill="#7dd3fc" opacity="0">
-    [ &gt;&gt; ] status............... shipping clean, fast software
+    [ &gt;&gt; ] base................. Patna, India · di7xu.vercel.app
     <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.69;0.695;0.95;1" dur="16s" repeatCount="indefinite"/>
   </text>
 
