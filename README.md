@@ -65,6 +65,8 @@
 | **AutoClip (Clipper)** | Python, FFmpeg, OpenCV, YouTube Data API | Automated media processing pipeline that detects speakers and facecams in long-form livestreams, slices highlights, renders 4K vertical clips, and publishes YouTube Shorts automatically. | [Code](https://github.com/di7xu/Clipper) |
 | **CoderGift – Birthday Surprise** | Vanilla JS, Web Audio API, Canvas Confetti, CSS3 3D | An aesthetic interactive surprise website featuring procedural Lo-Fi vinyl music via Web Audio API, real microphone candle blowing detection, and 3D wax seal unboxing. | [Live](https://codergift.vercel.app) · [Code](https://github.com/di7xu/Bday-Wish) |
 | **MediRoute** | React, TypeScript, Node.js, Express, Hospital Matching Algorithm | Emergency healthcare facility matching & navigation application focused on Patna, Bihar. Prioritizes verified clinical capabilities (trauma, cath lab, burn unit) over pure distance. | [Portfolio](https://di7xu.vercel.app) |
+| **VideoShare** | JavaScript, fastify, ffmpeg, hls | Stream local laptop videos & audio to any phone browser over Wi-Fi using Fastify + Adaptive HLS (QSV/FFmpeg), offline QR codes, and zero third-party phone apps. | [Code](https://github.com/di7xu/VideoShare) |
+| **LiteWall** | Rust | windows wallpaper video-wallpaper live-wallpaper win32 direct3d11 media-foundation low-memory gpu-accelerated windows-11 cpp csharp | [Code](https://github.com/di7xu/LiteWall) |
 <!-- PORTFOLIO_PROJECTS:END -->
 
 ### 📌 Pinned Open-Source Repositories

@@ -209,10 +209,14 @@ async function main() {
   }
 
   try {
+    const ghHeaders = { 'User-Agent': 'di7xu-profile-sync' };
+    if (process.env.GITHUB_TOKEN) {
+      ghHeaders.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
+    }
     const [portRes, ghRes] = await Promise.all([
       fetch(PORTFOLIO_API, { signal: AbortSignal.timeout(10000) }),
       fetch(GITHUB_REPOS_API, {
-        headers: { 'User-Agent': 'di7xu-profile-sync' },
+        headers: ghHeaders,
         signal: AbortSignal.timeout(10000),
       }),
     ]);

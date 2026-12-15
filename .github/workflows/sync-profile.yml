@@ -21,6 +21,8 @@ jobs:
           node-version: '22'
 
       - name: Sync GitHub contributions and portfolio data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/sync-profile.mjs
 
       - name: Commit and push updates
