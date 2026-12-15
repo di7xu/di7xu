@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 70" width="1200" height="70">
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="0.15" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="0.5" stop-color="#22d3ee" stop-opacity="1"/>
+      <stop offset="0.85" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="gl" x="-10%" y="-80%" width="120%" height="260%">
+      <feGaussianBlur stdDeviation="2.6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Base oscilloscope / electronics pulse trace -->
+  <path
+    d="M0 35 L60 35 L70 35 L76 28 L82 35 L92 35 L96 40 L102 6 L108 62 L114 35 L128 35 L136 26 L146 35 L200 35 L260 35 L270 35 L276 28 L282 35 L292 35 L296 40 L302 6 L308 62 L314 35 L328 35 L336 26 L346 35 L400 35 L460 35 L470 35 L476 28 L482 35 L492 35 L496 40 L502 6 L508 62 L514 35 L528 35 L536 26 L546 35 L600 35 L660 35 L670 35 L676 28 L682 35 L692 35 L696 40 L702 6 L708 62 L714 35 L728 35 L736 26 L746 35 L800 35 L860 35 L870 35 L876 28 L882 35 L892 35 L896 40 L902 6 L908 62 L914 35 L928 35 L936 26 L946 35 L1000 35 L1060 35 L1070 35 L1076 28 L1082 35 L1092 35 L1096 40 L1102 6 L1108 62 L1114 35 L1128 35 L1136 26 L1146 35 L1200 35"
+    stroke="#0c4a6e"
+    stroke-width="2"
+    fill="none"
+    opacity="0.85"
+  />
+
+  <!-- Primary glowing traveling pulse -->
+  <path
+    d="M0 35 L60 35 L70 35 L76 28 L82 35 L92 35 L96 40 L102 6 L108 62 L114 35 L128 35 L136 26 L146 35 L200 35 L260 35 L270 35 L276 28 L282 35 L292 35 L296 40 L302 6 L308 62 L314 35 L328 35 L336 26 L346 35 L400 35 L460 35 L470 35 L476 28 L482 35 L492 35 L496 40 L502 6 L508 62 L514 35 L528 35 L536 26 L546 35 L600 35 L660 35 L670 35 L676 28 L682 35 L692 35 L696 40 L702 6 L708 62 L714 35 L728 35 L736 26 L746 35 L800 35 L860 35 L870 35 L876 28 L882 35 L892 35 L896 40 L902 6 L908 62 L914 35 L928 35 L936 26 L946 35 L1000 35 L1060 35 L1070 35 L1076 28 L1082 35 L1092 35 L1096 40 L1102 6 L1108 62 L1114 35 L1128 35 L1136 26 L1146 35 L1200 35"
+    pathLength="1000"
+    stroke="url(#g)"
+    stroke-width="3"
+    fill="none"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    stroke-dasharray="140 860"
+    filter="url(#gl)"
+  >
+    <animate attributeName="stroke-dashoffset" values="1000;0" dur="3.8s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Secondary trailing cyan pulse -->
+  <path
+    d="M0 35 L60 35 L70 35 L76 28 L82 35 L92 35 L96 40 L102 6 L108 62 L114 35 L128 35 L136 26 L146 35 L200 35 L260 35 L270 35 L276 28 L282 35 L292 35 L296 40 L302 6 L308 62 L314 35 L328 35 L336 26 L346 35 L400 35 L460 35 L470 35 L476 28 L482 35 L492 35 L496 40 L502 6 L508 62 L514 35 L528 35 L536 26 L546 35 L600 35 L660 35 L670 35 L676 28 L682 35 L692 35 L696 40 L702 6 L708 62 L714 35 L728 35 L736 26 L746 35 L800 35 L860 35 L870 35 L876 28 L882 35 L892 35 L896 40 L902 6 L908 62 L914 35 L928 35 L936 26 L946 35 L1000 35 L1060 35 L1070 35 L1076 28 L1082 35 L1092 35 L1096 40 L1102 6 L1108 62 L1114 35 L1128 35 L1136 26 L1146 35 L1200 35"
+    pathLength="1000"
+    stroke="#22d3ee"
+    stroke-width="2"
+    fill="none"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    stroke-dasharray="55 945"
+    filter="url(#gl)"
+  >
+    <animate attributeName="stroke-dashoffset" values="1000;0" dur="3.8s" begin="1.9s" repeatCount="indefinite"/>
+  </path>
+</svg>
