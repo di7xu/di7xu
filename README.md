@@ -55,17 +55,19 @@
 
 </div>
 
+<!-- PORTFOLIO_PROJECTS:START -->
 | Project | Stack | What It Does | Links |
 | :--- | :--- | :--- | :--- |
-| **Print & Pickup (FastPrint)** | React 19, TS, Three.js, Tauri v2, Rust (Axum), Supabase, Razorpay | Zero-wait QR print shop: scan counter QR, unlock/trim PDFs in-browser, pay & dispatch straight to a native Rust + Tauri desktop app | [Live](https://fastprints.vercel.app) · [Code](https://github.com/di7xu/FastPrint) |
-| **CampusCare** | React 19, TS, Express, Supabase, Kotlin, Jetpack Compose | AI-driven campus grievance & student safety platform with cryptographic anonymity and native Android app | [Live](https://cmpscare.vercel.app) · [APK](https://cmpscare.vercel.app/CampusCare-v1.0-student.apk) |
-| **The Royal Rasoi** | React 19, TS, Motion, Groq Cloud, Qwen LLM | Luxury restaurant web app featuring *Shahi Khansama* AI dining concierge & 1-click WhatsApp ordering | [Live](https://royal-rasoi-beta.vercel.app/) · [Code](https://github.com/di7xu/Royal-resturant) |
-| **LiteWall** | Rust, Win32, Direct3D11, Media Foundation | Low-memory GPU-accelerated live video wallpaper engine for Windows 11 | [Code](https://github.com/di7xu/LiteWall) |
-| **VideoShare** | Node.js, Fastify, Adaptive HLS, QSV/FFmpeg | Stream local laptop media to any phone browser over Wi-Fi via offline QR codes | [Code](https://github.com/di7xu/VideoShare) |
-| **AutoClip (Clipper)** | Python, FFmpeg, OpenCV, YouTube Data API | 100% local autonomous AI pipeline slicing livestreams into 4K vertical Shorts/Reels/TikToks | [Code](https://github.com/di7xu/Clipper) |
-| **ElectroKit** | Android, Kotlin 2.0, Jetpack Compose, Firebase | Offline electronics toolkit with 400+ component datasheets & engineering calculators | [Code](https://github.com/di7xu/ElectroKit) · [APK](https://github.com/di7xu/ElectroKit/raw/main/Build_Releases_APK/ElectroKit_v4.0.2.apk) |
-| **MediRoute** | React, TypeScript, Node.js, Express | Emergency healthcare facility matching & navigation app focused on verified clinical capabilities in Patna | [Portfolio](https://di7xu.vercel.app) |
-| **CoderGift (Bday-Wish)** | Vanilla JS, Web Audio API, CSS3 3D, Gemini AI | Interactive 3D wax-seal envelope, procedural Lo-Fi vinyl music & mic candle blowing detection | [Live](https://codergift.vercel.app) · [Code](https://github.com/di7xu/Bday-Wish) |
+| **Print & Pickup (FastPrint)** | React 19, TypeScript, Tailwind CSS v4, Three.js, Tauri v2, Rust (Axum), Supabase, Razorpay | Zero-wait QR print shop workflow: customers scan a permanent counter QR, unlock password-protected PDFs and trim pages in-browser, pay online or at the counter, and dispatch directly to a lightweight native Rust + Tauri v2 Windows counter app. | [Live](https://fastprints.vercel.app) · [Code](https://github.com/di7xu/FastPrint) |
+| **CampusCare** | React 19, TypeScript, Express, Supabase (PostgreSQL), Kotlin, Jetpack Compose | Unified AI-driven campus grievance and student safety platform featuring cryptographic anonymity, facility maintenance tracking, and an official native Android student app. | [Live](https://cmpscare.vercel.app) · [APK](https://cmpscare.vercel.app/CampusCare-v1.0-student.apk) |
+| **The Royal Rasoi** | React 19, TypeScript, Motion, Groq Cloud, Qwen LLM | Luxury restaurant dining web platform featuring 'Shahi Khansama', an ultra-fast AI dining concierge with strict culinary guardrails and mobile-first glassmorphic UI. | [Live](https://royal-rasoi-beta.vercel.app/) · [Code](https://github.com/di7xu/Royal-resturant) |
+| **ElectroKit – Electronics Toolkit** | Android, Kotlin, Firebase, Material Design 3 | An all-in-one electronics engineering toolkit for students featuring resistor color codes, SMD resistor codes, capacitor & inductor codes, Ohm's Law, power, and number system calculators. | [Code](https://github.com/di7xu/ElectroKit) · [APK](https://github.com/di7xu/ElectroKit/raw/main/Build_Releases_APK/ElectroKit_v4.0.2.apk) |
+| **AutoClip (Clipper)** | Python, FFmpeg, OpenCV, YouTube Data API | Automated media processing pipeline that detects speakers and facecams in long-form livestreams, slices highlights, renders 4K vertical clips, and publishes YouTube Shorts automatically. | [Code](https://github.com/di7xu/Clipper) |
+| **CoderGift – Birthday Surprise** | Vanilla JS, Web Audio API, Canvas Confetti, CSS3 3D | An aesthetic interactive surprise website featuring procedural Lo-Fi vinyl music via Web Audio API, real microphone candle blowing detection, and 3D wax seal unboxing. | [Live](https://codergift.vercel.app) · [Code](https://github.com/di7xu/Bday-Wish) |
+| **MediRoute** | React, TypeScript, Node.js, Express, Hospital Matching Algorithm | Emergency healthcare facility matching & navigation application focused on Patna, Bihar. Prioritizes verified clinical capabilities (trauma, cath lab, burn unit) over pure distance. | [Portfolio](https://di7xu.vercel.app) |
+| **VideoShare** | JavaScript, fastify, ffmpeg, hls | Stream local laptop videos & audio to any phone browser over Wi-Fi using Fastify + Adaptive HLS (QSV/FFmpeg), offline QR codes, and zero third-party phone apps. | [Code](https://github.com/di7xu/VideoShare) |
+| **LiteWall** | Rust | windows wallpaper video-wallpaper live-wallpaper win32 direct3d11 media-foundation low-memory gpu-accelerated windows-11 cpp csharp | [Code](https://github.com/di7xu/LiteWall) |
+<!-- PORTFOLIO_PROJECTS:END -->
 
 ### 📌 Pinned Open-Source Repositories
 
@@ -144,9 +146,10 @@
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=di7xu&theme=dark&background=060a13&border=1e293b&ring=818cf8&fire=34d399&currStreakNum=38bdf8&sideNums=7dd3fc&currStreakLabel=818cf8&sideLabels=94a3b8&dates=94a3b8" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=di7xu&bg_color=060a13&color=38bdf8&line=818cf8&point=34d399&area=true&area_color=6366f1&hide_border=true" width="95%" />
+<img src="activity.svg" alt="30-Day Contribution Wave" width="95%" />
 
-<img src="https://github-profile-trophy.vercel.app/?username=di7xu&theme=tokyonight&no-frame=true&no-bg=true&row=1&margin-w=12" />
+<img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=di7xu&theme=tokyonight" />
+<img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=di7xu&theme=tokyonight&utcOffset=5.5" />
 
 </div>
 
