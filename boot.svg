@@ -1,59 +1,64 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 295" width="700" height="295">
   <defs>
     <linearGradient id="tb" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#0c4a6e"/>
-      <stop offset="1" stop-color="#082f49"/>
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="borderG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#818cf8"/>
+      <stop offset="0.5" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#34d399"/>
     </linearGradient>
   </defs>
 
-  <rect x="1" y="1" width="698" height="293" rx="14" fill="#020b1a" stroke="#38bdf8" stroke-width="2"/>
+  <rect x="1" y="1" width="698" height="293" rx="14" fill="#060a13" stroke="url(#borderG)" stroke-width="2"/>
   <path d="M1 15a14 14 0 0 1 14-14h670a14 14 0 0 1 14 14V38H1Z" fill="url(#tb)"/>
   <circle cx="24" cy="20" r="6" fill="#f87171"/>
   <circle cx="46" cy="20" r="6" fill="#fbbf24"/>
-  <circle cx="68" cy="20" r="6" fill="#4ade80"/>
-  <text x="350" y="25" text-anchor="middle" font-family="Courier New,Consolas,monospace" font-size="13" fill="#7dd3fc">di7xu@github: ~</text>
+  <circle cx="68" cy="20" r="6" fill="#34d399"/>
+  <text x="350" y="25" text-anchor="middle" font-family="Courier New,Consolas,monospace" font-size="13" fill="#94a3b8">di7xu@dev: ~/workspace</text>
 
-  <text x="28" y="76" font-family="Courier New,Consolas,monospace" font-size="14.5" fill="#e0f2fe" opacity="0">
-    $ ./boot_sequence.sh
+  <text x="28" y="76" font-family="Courier New,Consolas,monospace" font-size="14.5" fill="#e2e8f0" opacity="0">
+    $ di7xu --profile --stack
     <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.035;0.04;0.95;1" dur="16s" repeatCount="indefinite"/>
   </text>
 
-  <text x="28" y="106" font-family="Courier New,Consolas,monospace" font-size="14.5" fill="#4ade80" opacity="0">
-    [ OK ] electronics.......... Circuits · Sensors · Arduino · RPi
+  <text x="28" y="106" font-family="Courier New,Consolas,monospace" font-size="14.5" fill="#34d399" opacity="0">
+    [ OK ] frontend............. React · TypeScript · Tailwind
     <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.14;0.145;0.95;1" dur="16s" repeatCount="indefinite"/>
   </text>
 
-  <text x="28" y="135" font-family="Courier New,Consolas,monospace" font-size="14.5" fill="#4ade80" opacity="0">
-    [ OK ] languages............ Python · Rust · Kotlin · C · C++ · TS
+  <text x="28" y="135" font-family="Courier New,Consolas,monospace" font-size="14.5" fill="#34d399" opacity="0">
+    [ OK ] backend-systems...... Rust · Tauri v2 · Fastify · Python
     <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.25;0.255;0.95;1" dur="16s" repeatCount="indefinite"/>
   </text>
 
-  <text x="28" y="164" font-family="Courier New,Consolas,monospace" font-size="14.5" fill="#4ade80" opacity="0">
-    [ OK ] systems-dev.......... Tauri v2 · Win32/D3D11 · Android
+  <text x="28" y="164" font-family="Courier New,Consolas,monospace" font-size="14.5" fill="#34d399" opacity="0">
+    [ OK ] mobile-apps.......... Kotlin · Jetpack Compose · Android
     <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.36;0.365;0.95;1" dur="16s" repeatCount="indefinite"/>
   </text>
 
-  <text x="28" y="193" font-family="Courier New,Consolas,monospace" font-size="14.5" fill="#22d3ee" opacity="0">
-    [ &gt;&gt; ] ai-media............. OpenCV · FFmpeg · GenAI · Groq
+  <text x="28" y="193" font-family="Courier New,Consolas,monospace" font-size="14.5" fill="#38bdf8" opacity="0">
+    [ &gt;&gt; ] ai-automation........ OpenCV · FFmpeg · Groq · GenAI
     <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.47;0.475;0.95;1" dur="16s" repeatCount="indefinite"/>
   </text>
 
-  <text x="28" y="222" font-family="Courier New,Consolas,monospace" font-size="14.5" fill="#22d3ee" opacity="0">
-    [ &gt;&gt; ] campus............... GP Patna-7 · Patna, Bihar
+  <text x="28" y="222" font-family="Courier New,Consolas,monospace" font-size="14.5" fill="#a5b4fc" opacity="0">
+    [ &gt;&gt; ] shipped.............. FastPrint · LiteWall · Clipper
     <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.58;0.585;0.95;1" dur="16s" repeatCount="indefinite"/>
   </text>
 
   <text x="28" y="251" font-family="Courier New,Consolas,monospace" font-size="14.5" fill="#7dd3fc" opacity="0">
-    [ &gt;&gt; ] status............... building + learning
+    [ &gt;&gt; ] status............... shipping clean, fast software
     <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.69;0.695;0.95;1" dur="16s" repeatCount="indefinite"/>
   </text>
 
   <text x="28" y="276" font-family="Courier New,Consolas,monospace" font-size="14.5" fill="#38bdf8" opacity="0">
-    &gt; Welcome, visitor
+    &gt; Ready to build.
     <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.79;0.795;0.95;1" dur="16s" repeatCount="indefinite"/>
   </text>
 
-  <rect x="192" y="263" width="9" height="16" fill="#38bdf8">
+  <rect x="184" y="263" width="9" height="16" fill="#38bdf8">
     <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
   </rect>
 </svg>
