@@ -1,8 +1,6 @@
 <div align="center">
 
-<a href="https://di7xu.vercel.app">
 <img src="banner.svg" alt="Dilip Kumar — Software Developer" width="100%"/>
-</a>
 
 <a href="https://github.com/di7xu?tab=repositories">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=45&lines=Software+Developer+%26+AI+Builder+from+Patna%2C+India;Full-Stack+Web+%E2%80%A2+Tauri+%2B+Rust+Desktop+%E2%80%A2+Android;React+19+%E2%80%A2+TypeScript+%E2%80%A2+Rust+%E2%80%A2+Python+%E2%80%A2+Kotlin;Shipping+FastPrint%2C+CampusCare%2C+LiteWall+%26+Clipper" alt="typing" />
@@ -10,7 +8,14 @@
 
 [![visitors](https://komarev.com/ghpvc/?username=di7xu&label=VISITORS&color=6366f1&style=for-the-badge)](https://github.com/di7xu)
 [![followers](https://img.shields.io/github/followers/di7xu?style=for-the-badge&color=38bdf8&logo=github&logoColor=black)](https://github.com/di7xu?tab=followers)
-[![portfolio](https://img.shields.io/badge/PORTFOLIO-di7xu.vercel.app-10b981?style=for-the-badge&logo=vercel&logoColor=white)](https://di7xu.vercel.app)
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-060a13?style=for-the-badge&logo=github&logoColor=38bdf8)](https://github.com/di7xu)
+[![Instagram](https://img.shields.io/badge/Instagram-060a13?style=for-the-badge&logo=instagram&logoColor=818cf8)](https://www.instagram.com/di7xu)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/di7xu)
+[![YouTube](https://img.shields.io/badge/YouTube-060a13?style=for-the-badge&logo=youtube&logoColor=38bdf8)](https://www.youtube.com/@di7xu)
+[![Portfolio](https://img.shields.io/badge/Portfolio-10b981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://di7xu.vercel.app)
 
 </div>
 
@@ -138,7 +143,8 @@
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-6366f1?style=for-the-badge&logo=vercel&logoColor=white)](https://di7xu.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-060a13?style=for-the-badge&logo=github&logoColor=38bdf8)](https://github.com/di7xu)
+[![Portfolio](https://img.shields.io/badge/Portfolio-10b981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://di7xu.vercel.app)
 [![Gmail](https://img.shields.io/badge/Email-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dk2017044@hotmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/di7xu)
 [![YouTube](https://img.shields.io/badge/YouTube-060a13?style=for-the-badge&logo=youtube&logoColor=38bdf8)](https://www.youtube.com/@di7xu)
