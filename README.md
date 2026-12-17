@@ -99,7 +99,7 @@
 <tr>
 <td align="center">
 <a href="https://github.com/di7xu/Royal-resturant">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=di7xu&repo=Royal-resturant&theme=dark&bg_color=060a13&border_color=1e293b&title_color=38bdf8&icon_color=818cf8&text_color=cbd5e1" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=di7xu&repo=Royal-resturant&theme=dark&bg_color=060a13&border_color=1e293b&title_color=38bdf8&icon_color=818cf8&text_color=cbd5e1&cache_seconds=1800" />
 </a>
 </td>
 <td align="center">
@@ -141,8 +141,8 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=di7xu&show_icons=true&theme=dark&hide_border=false&border_color=1e293b&bg_color=060a13&title_color=38bdf8&icon_color=818cf8&text_color=cbd5e1" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=di7xu&layout=compact&theme=dark&hide_border=false&border_color=1e293b&bg_color=060a13&title_color=38bdf8&text_color=cbd5e1" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=di7xu&show_icons=true&theme=dark&hide_border=false&border_color=1e293b&bg_color=060a13&title_color=38bdf8&icon_color=818cf8&text_color=cbd5e1&cache_seconds=1800" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=di7xu&layout=compact&theme=dark&hide_border=false&border_color=1e293b&bg_color=060a13&title_color=38bdf8&text_color=cbd5e1&cache_seconds=1800" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=di7xu&theme=dark&background=060a13&border=1e293b&ring=818cf8&fire=34d399&currStreakNum=38bdf8&sideNums=7dd3fc&currStreakLabel=818cf8&sideLabels=94a3b8&dates=94a3b8" />
 
