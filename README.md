@@ -1,14 +1,16 @@
 <div align="center">
 
+<a href="https://di7xu.vercel.app">
 <img src="banner.svg" alt="Dilip Kumar — Software Developer" width="100%"/>
+</a>
 
-<a href="https://git.io/typing-svg">
+<a href="https://github.com/di7xu?tab=repositories">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=45&lines=Software+Developer+%26+AI+Builder+from+Patna%2C+India;Full-Stack+Web+%E2%80%A2+Tauri+%2B+Rust+Desktop+%E2%80%A2+Android;React+19+%E2%80%A2+TypeScript+%E2%80%A2+Rust+%E2%80%A2+Python+%E2%80%A2+Kotlin;Shipping+FastPrint%2C+CampusCare%2C+LiteWall+%26+Clipper" alt="typing" />
 </a>
 
-![visitors](https://komarev.com/ghpvc/?username=di7xu&label=VISITORS&color=6366f1&style=for-the-badge)
-![followers](https://img.shields.io/github/followers/di7xu?style=for-the-badge&color=38bdf8&logo=github&logoColor=black)
-![portfolio](https://img.shields.io/badge/PORTFOLIO-di7xu.vercel.app-10b981?style=for-the-badge&logo=vercel&logoColor=white)
+[![visitors](https://komarev.com/ghpvc/?username=di7xu&label=VISITORS&color=6366f1&style=for-the-badge)](https://github.com/di7xu)
+[![followers](https://img.shields.io/github/followers/di7xu?style=for-the-badge&color=38bdf8&logo=github&logoColor=black)](https://github.com/di7xu?tab=followers)
+[![portfolio](https://img.shields.io/badge/PORTFOLIO-di7xu.vercel.app-10b981?style=for-the-badge&logo=vercel&logoColor=white)](https://di7xu.vercel.app)
 
 </div>
 
@@ -32,14 +34,14 @@
 
 <br/><br/>
 
-![Python](https://img.shields.io/badge/Python-22d3ee?style=for-the-badge&logo=python&logoColor=black)
-![Rust](https://img.shields.io/badge/Rust_&_Axum-6366f1?style=for-the-badge&logo=rust&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-38bdf8?style=for-the-badge&logo=typescript&logoColor=black)
-![React](https://img.shields.io/badge/React_19-0ea5e9?style=for-the-badge&logo=react&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin_&_Compose-818cf8?style=for-the-badge&logo=kotlin&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri_v2-34d399?style=for-the-badge&logo=tauri&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase_&_PostgreSQL-0284c7?style=for-the-badge&logo=supabase&logoColor=white)
+[![Python](https://img.shields.io/badge/Python-22d3ee?style=for-the-badge&logo=python&logoColor=black)](https://github.com/di7xu?tab=repositories&language=python)
+[![Rust](https://img.shields.io/badge/Rust_&_Axum-6366f1?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/di7xu?tab=repositories&language=rust)
+[![TypeScript](https://img.shields.io/badge/TypeScript-38bdf8?style=for-the-badge&logo=typescript&logoColor=black)](https://github.com/di7xu?tab=repositories&language=typescript)
+[![React](https://img.shields.io/badge/React_19-0ea5e9?style=for-the-badge&logo=react&logoColor=white)](https://di7xu.vercel.app)
+[![Kotlin](https://img.shields.io/badge/Kotlin_&_Compose-818cf8?style=for-the-badge&logo=kotlin&logoColor=white)](https://github.com/di7xu?tab=repositories&language=kotlin)
+[![Tauri](https://img.shields.io/badge/Tauri_v2-34d399?style=for-the-badge&logo=tauri&logoColor=black)](https://github.com/di7xu/FastPrint)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
+[![Supabase](https://img.shields.io/badge/Supabase_&_PostgreSQL-0284c7?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com)
 
 </div>
 
