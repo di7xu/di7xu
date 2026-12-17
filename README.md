@@ -45,29 +45,6 @@
 
 <img src="divider.svg" width="100%"/>
 
-## 🚀 FEATURED SOFTWARE & LIVE BUILDS
-
-<div align="center">
-
-![shipped](https://img.shields.io/badge/✅_SHIPPED_ON_VERCEL-34d399?style=flat-square)
-![systems](https://img.shields.io/badge/⚡_RUST_&_NATIVE_APPS-38bdf8?style=flat-square)
-![ai](https://img.shields.io/badge/🧠_AI_&_AUTOMATION-818cf8?style=flat-square)
-
-</div>
-
-<!-- PORTFOLIO_PROJECTS:START -->
-| Project | Stack | What It Does | Links |
-| :--- | :--- | :--- | :--- |
-| **Print & Pickup (FastPrint)** | React 19, TypeScript, Tailwind CSS v4, Three.js, Tauri v2, Rust (Axum), Supabase, Razorpay | Zero-wait QR print shop workflow: customers scan a permanent counter QR, unlock password-protected PDFs and trim pages in-browser, pay online or at the counter, and dispatch directly to a lightweight native Rust + Tauri v2 Windows counter app. | [Live](https://fastprints.vercel.app) · [Code](https://github.com/di7xu/FastPrint) |
-| **CampusCare** | React 19, TypeScript, Express, Supabase (PostgreSQL), Kotlin, Jetpack Compose | Unified AI-driven campus grievance and student safety platform featuring cryptographic anonymity, facility maintenance tracking, and an official native Android student app. | [Live](https://cmpscare.vercel.app) · [APK](https://cmpscare.vercel.app/CampusCare-v1.0-student.apk) |
-| **The Royal Rasoi** | React 19, TypeScript, Motion, Groq Cloud, Qwen LLM | Luxury restaurant dining web platform featuring 'Shahi Khansama', an ultra-fast AI dining concierge with strict culinary guardrails and mobile-first glassmorphic UI. | [Live](https://royal-rasoi-beta.vercel.app/) · [Code](https://github.com/di7xu/Royal-resturant) |
-| **ElectroKit – Electronics Toolkit** | Android, Kotlin, Firebase, Material Design 3 | An all-in-one electronics engineering toolkit for students featuring resistor color codes, SMD resistor codes, capacitor & inductor codes, Ohm's Law, power, and number system calculators. | [Code](https://github.com/di7xu/ElectroKit) · [APK](https://github.com/di7xu/ElectroKit/raw/main/Build_Releases_APK/ElectroKit_v4.0.2.apk) |
-| **AutoClip (Clipper)** | Python, FFmpeg, OpenCV, YouTube Data API | Automated media processing pipeline that detects speakers and facecams in long-form livestreams, slices highlights, renders 4K vertical clips, and publishes YouTube Shorts automatically. | [Code](https://github.com/di7xu/Clipper) |
-| **CoderGift – Birthday Surprise** | Vanilla JS, Web Audio API, Canvas Confetti, CSS3 3D | An aesthetic interactive surprise website featuring procedural Lo-Fi vinyl music via Web Audio API, real microphone candle blowing detection, and 3D wax seal unboxing. | [Live](https://codergift.vercel.app) · [Code](https://github.com/di7xu/Bday-Wish) |
-| **MediRoute** | React, TypeScript, Node.js, Express, Hospital Matching Algorithm | Emergency healthcare facility matching & navigation application focused on Patna, Bihar. Prioritizes verified clinical capabilities (trauma, cath lab, burn unit) over pure distance. | [Portfolio](https://di7xu.vercel.app) |
-| **VideoShare** | JavaScript, fastify, ffmpeg, hls | Stream local laptop videos & audio to any phone browser over Wi-Fi using Fastify + Adaptive HLS (QSV/FFmpeg), offline QR codes, and zero third-party phone apps. | [Code](https://github.com/di7xu/VideoShare) |
-| **LiteWall** | Rust | windows wallpaper video-wallpaper live-wallpaper win32 direct3d11 media-foundation low-memory gpu-accelerated windows-11 cpp csharp | [Code](https://github.com/di7xu/LiteWall) |
-<!-- PORTFOLIO_PROJECTS:END -->
 
 ### 📌 Pinned Open-Source Repositories
 
